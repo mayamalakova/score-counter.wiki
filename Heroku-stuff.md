@@ -1,0 +1,1 @@
+heroku git:clone -a impington-score-counter
