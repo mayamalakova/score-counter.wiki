@@ -1,1 +1,3 @@
-heroku git:clone -a impington-score-counter
+```
+heroku git:remote -a impington-score-counter
+```
